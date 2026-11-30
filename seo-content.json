@@ -1,0 +1,69 @@
+{
+  "origin": "https://parksnearme.pages.dev",
+  "siteName": "Parks Near Me",
+  "slug": "public-park-visit-and-facilities-guide",
+  "categoryLabel": "park",
+  "kicker": "Public parks and recreation",
+  "title": "Finding a Park Near You: Facilities, Accessibility, Safety and Visit Planning",
+  "description": "Plan a visit to a nearby public park with checks for opening hours, facilities, accessibility, walking routes, rules and local notices.",
+  "intro": "A park map pin can help you find a green space, but facility details and access rules vary by city and managing authority. Check the park's current notice or municipal channel before making a special trip, especially for sports areas, events or restricted zones.",
+  "guideCardTitle": "Park guide: facilities, access and safe visit planning",
+  "guideCardDescription": "Know what to check for walking, play areas, toilets, parking and accessibility before visiting.",
+  "sections": [
+    {
+      "heading": "Check facilities and access before travelling",
+      "body": "Parks can differ in size, entrances, opening times, lighting, toilets, drinking water, playgrounds, exercise equipment, seating and parking. A map may show the park boundary but not every amenity. Check the local municipal or park authority notice for maintenance closures and entry rules.",
+      "points": [
+        "Confirm current opening hours and any entry restrictions.",
+        "Check whether toilets, drinking water and seating are available.",
+        "Look for accessible paths and suitable entrances if needed.",
+        "Confirm whether pets, bicycles or organised sports are permitted."
+      ]
+    },
+    {
+      "heading": "Choose a route that fits the visit",
+      "body": "For a short walk, identify the entrance and loop path before arriving. For a family visit, check the location of play areas and safe meeting points. For exercise, consider surface condition, lighting and whether a track is shared with cyclists. Avoid entering closed, poorly lit or maintenance areas.",
+      "points": [
+        "Use the marked public entrance and pathways.",
+        "Keep children within sight and agree on a meeting point.",
+        "Carry water and plan for heat, rain and seasonal conditions.",
+        "Respect posted instructions around lakes, gardens and wildlife."
+      ]
+    },
+    {
+      "heading": "Respect park rules and report problems",
+      "body": "Parks are shared public spaces. Use bins, keep noise considerate, avoid damaging plants and follow restrictions around pets, fires, vehicles and events. If a listing shows a closed entrance or missing facility, report the issue through the park authority or the map's contribution route so future visitors can verify it.",
+      "points": [
+        "Check municipal notices for events and temporary closures.",
+        "Do not feed wildlife or disturb nesting areas.",
+        "Use designated play and sports zones where marked.",
+        "Report broken lighting, unsafe equipment or access barriers to the authority."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I check if a public park is open today?",
+      "a": "Check the municipal or park authority's official notice and confirm directly if hours are not published. Temporary closures and maintenance may not appear on map listings."
+    },
+    {
+      "q": "Do all parks have toilets and drinking water?",
+      "a": "No. Facilities vary by park and managing authority. Check the specific park listing and confirm with the authority if an amenity is essential."
+    },
+    {
+      "q": "Are bicycles and pets allowed in public parks?",
+      "a": "Rules differ by location and park zone. Follow posted notices and check the official park authority's rules before bringing a bicycle or pet."
+    },
+    {
+      "q": "How do I report a damaged play area or unsafe path?",
+      "a": "Use the local municipal grievance channel or park authority contact, providing the park name, entrance or precise location and a clear description."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Housing and Urban Affairs",
+      "url": "https://mohua.gov.in/",
+      "note": "Urban development and city programme information; local park rules are issued by the relevant authority."
+    }
+  ]
+}
