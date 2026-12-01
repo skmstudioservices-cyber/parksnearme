@@ -65,5 +65,66 @@
       "url": "https://mohua.gov.in/",
       "note": "Urban development and city programme information; local park rules are issued by the relevant authority."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "public-park-visit-facilities-accessibility-and-safety-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "park",
+      "title": "Planning a Park Visit: Opening Rules, Facilities, Accessibility and Safety",
+      "description": "Plan a park visit with checks for official opening information, entrances, paths, toilets, play areas, accessibility and safe conduct.",
+      "intro": "A park map listing helps you find a green space, but it does not confirm current opening hours, maintenance closures or facility availability. Check the managing authority's latest notices and follow the rules displayed at the entrance.",
+      "sections": [
+        {
+          "heading": "Confirm the entrance and park rules",
+          "body": "Large parks may have several gates, separate pedestrian and vehicle entrances, and different rules for events or special areas. Confirm which entrance is open and whether there are restrictions on pets, cycles, food, photography or group activities. Do not assume that every mapped access point is available.",
+          "points": [
+            "Check the managing authority's current notices and entrance details.",
+            "Review rules for pets, cycles, events and restricted areas.",
+            "Use marked paths and follow signs at the park."
+          ]
+        },
+        {
+          "heading": "Check facilities and accessibility",
+          "body": "Toilets, drinking water, play equipment, seating, lighting and accessible paths may vary by park and can be closed for maintenance. Ask the authority about step-free routes or accessible facilities when needed. A map pin or photo does not confirm that a facility is currently usable.",
+          "points": [
+            "Confirm toilets, water and other essential facilities before relying on them.",
+            "Check path surfaces, slopes and accessible entrances.",
+            "Supervise children around play equipment and water features."
+          ]
+        },
+        {
+          "heading": "Enjoy the space responsibly",
+          "body": "Use waste bins, respect planted areas and wildlife, and keep noise at a considerate level. Follow local safety advice during extreme weather and avoid isolated or closed areas. If you spot damaged equipment or a hazard, report it to the park authority rather than attempting repairs.",
+          "points": [
+            "Leave litter in bins and avoid damaging plants or habitats.",
+            "Follow closures and local weather or safety notices.",
+            "Report hazards to the managing authority."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does a park listing confirm the park is open now?",
+          "a": "Not necessarily. Hours and closures vary. Check the park authority's latest notice or contact details before travelling."
+        },
+        {
+          "q": "Are toilets and drinking water available in every park?",
+          "a": "No. Facilities differ by park and may be temporarily closed. Confirm important facilities directly."
+        },
+        {
+          "q": "Can I cycle or bring pets into a park?",
+          "a": "Rules vary by park and local authority. Check entrance signs and current official guidance."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Housing and Urban Affairs",
+          "url": "https://mohua.gov.in/",
+          "note": "Urban development and city programme information; local park rules are issued by the relevant authority."
+        }
+      ]
+    }
   ]
 }
